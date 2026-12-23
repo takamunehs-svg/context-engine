@@ -115,8 +115,6 @@ Phase 2+: Core layer planned for open-source release (MIT or Apache 2.0).
 
 - **GitHub Issues**: [Issues](https://github.com/takamunehs-svg/context-engine/issues)
   (recommended for technical questions and bug reports)
-- **Email**: [takamune.contextengine@gmail.com](mailto:takamune.contextengine@gmail.com)
-  (general inquiries, partnership, press)
 - **X / Twitter**: To be added (handle migration in progress)
 
 ---
